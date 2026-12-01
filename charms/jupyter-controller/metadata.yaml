@@ -15,7 +15,7 @@ resources:
     type: oci-image
     description: 'Backing OCI image'
     auto-fetch: true
-    upstream-source: docker.io/charmedkubeflow/notebook-controller:1.11.1-ambient-4f51a5c-20261116134317
+    upstream-source: docker.io/charmedkubeflow/notebook-controller:1.11.1-ambient-77b6fb7-20261201052143
 provides:
   metrics-endpoint:
     interface: prometheus_scrape
