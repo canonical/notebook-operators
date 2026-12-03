@@ -2,4 +2,4 @@
 - ghcr.io/kubeflow/kubeflow/notebook-servers/jupyter-pytorch-full:v1.11.1
 - ghcr.io/kubeflow/kubeflow/notebook-servers/jupyter-pytorch-cuda-full:v1.11.1
 - ghcr.io/kubeflow/kubeflow/notebook-servers/jupyter-tensorflow-full:v1.11.1
-- ghcr.io/kubeflow/kubeflow/notebook-servers/jupyter-tensorflow-cuda-full:v1.11.1
+- docker.io/charmedkubeflow/jupyter-tensorflow-full:1.11.1-961d379-20261203081652
