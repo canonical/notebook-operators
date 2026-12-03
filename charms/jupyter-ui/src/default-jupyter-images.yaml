@@ -1,4 +1,4 @@
-- ghcr.io/kubeflow/kubeflow/notebook-servers/jupyter-scipy:v1.11.1
+- docker.io/charmedkubeflow/jupyter-scipy:1.11.1-0d2eabb-20261203081628
 - ghcr.io/kubeflow/kubeflow/notebook-servers/jupyter-pytorch-full:v1.11.1
 - ghcr.io/kubeflow/kubeflow/notebook-servers/jupyter-pytorch-cuda-full:v1.11.1
 - ghcr.io/kubeflow/kubeflow/notebook-servers/jupyter-tensorflow-full:v1.11.1
