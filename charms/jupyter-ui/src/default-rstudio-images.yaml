@@ -1,1 +1,1 @@
-- ghcr.io/kubeflow/kubeflow/notebook-servers/rstudio-tidyverse:v1.11.1
+- docker.io/charmedkubeflow/rstudio-tidyverse:v1.11.1-7fe9c9f-20261210143804
