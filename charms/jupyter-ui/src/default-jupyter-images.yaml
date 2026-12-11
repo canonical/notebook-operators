@@ -2,5 +2,5 @@
 - docker.io/charmedkubeflow/jupyter-pytorch-full:v1.10.0-d7721a2
 - docker.io/charmedkubeflow/jupyter-pytorch-cuda-full:1.11.1-c59dbb7-20261211095215
 - ghcr.io/kubeflow/kubeflow/notebook-servers/jupyter-pytorch-gaudi-full:v1.10.0
-- docker.io/charmedkubeflow/jupyter-tensorflow-full:1.11.1-c59dbb7-20261211095219
+- docker.io/charmedkubeflow/jupyter-tensorflow-full:1.11.1-3ccf8fa-20261211173913
 - ghcr.io/kubeflow/kubeflow/notebook-servers/jupyter-tensorflow-cuda-full:v1.10.0
