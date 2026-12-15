@@ -14,7 +14,7 @@ resources:
   oci-image:
     type: oci-image
     description: 'Backing OCI image'
-    upstream-source: docker.io/charmedkubeflow/jupyter-web-app:1.11.1-3ccf8fa-20261211173919
+    upstream-source: docker.io/charmedkubeflow/jupyter-web-app:1.11.1-07976de-20261215112051
 requires:
   istio-ingress-route:
     interface: istio_ingress_route
