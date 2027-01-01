@@ -1,1 +1,1 @@
-- ghcr.io/kubeflow/kubeflow/notebook-servers/codeserver-python:v1.11.1
+- docker.io/charmedkubeflow/codeserver-python:1.11.1-883e713-20270101050153
